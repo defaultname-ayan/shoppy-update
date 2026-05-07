@@ -64,11 +64,7 @@ Open `http://localhost:3000`
 
 ---
 
-## Screenshots
 
-_Add screenshots here_
-
----
 
 ## Future Plans
 
